@@ -4,7 +4,7 @@
 
 📍 Guadalajara, MX (UTC−6) · Remote, working US hours · 7+ years shipping software
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ricardo--estrada.vercel.app-2b4bff?style=flat-square&logo=vercel&logoColor=white)](https://ricardo-estrada.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ricardo--estrada--ai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-estrada-ai) [![Email](https://img.shields.io/badge/Email-ricardoestrada9898%40gmail.com-0b0d12?style=flat-square&logo=gmail&logoColor=white)](mailto:ricardoestrada9898@gmail.com) [![Resume](https://img.shields.io/badge/Resume-PDF-f5f4ef?style=flat-square&logo=readdotcv&logoColor=0b0d12)](https://ricardo-estrada.vercel.app/Ricardo_Estrada_CV.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ricardo--estrada.vercel.app-2b4bff?style=flat-square&logo=vercel&logoColor=white)](https://ricardo-estrada.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ricardo--estrada--ai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-estrada-ai) [![Email](https://img.shields.io/badge/Email-ricardoestrada9898%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ricardoestrada9898@gmail.com) [![Resume](https://img.shields.io/badge/Resume-PDF-f5f4ef?style=flat-square&logo=readdotcv&logoColor=0b0d12)](https://ricardo-estrada.vercel.app/Ricardo_Estrada_CV.pdf)
 
 > 💬 Questions about my experience? My portfolio has an **"Ask my AI"** chat grounded on my CV.
 
